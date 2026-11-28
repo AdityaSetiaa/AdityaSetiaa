@@ -88,31 +88,9 @@ Currently exploring distributed systems, Go, Rust and AI/ML.
 
 ## 🚀 Featured Projects
 
-### SAPOMS — B2B Order Management System
 
-A business management platform featuring dealer management, order processing, role-based access control, product management and financial workflows.
 
-- Backend migration from PHP to Next.js.
-- JWT authentication and role-based authorization.
-- PostgreSQL query optimization and database indexing.
-- Database migration and cloud infrastructure management.
-- Performance optimization and API development.
 
-**Stack:** Next.js, TypeScript, PostgreSQL, Prisma, AWS, Nginx
-
-### TrelliSnap — AI-Powered Productivity
-
-An AI-powered productivity application that converts handwritten tasks into structured digital task cards, reducing manual data entry and simplifying task management.
-
-**Focus:** Artificial Intelligence, Automation, Productivity
-
-### AdLeads — Conversational Lead Management
-
-A conversational lead management platform designed to automate customer interactions, lead qualification, trial bookings and payment workflows through WhatsApp.
-
-**Focus:** WhatsApp Cloud API, Webhooks, Automation, Payment Integration
-
----
 
 ## 📚 Currently Exploring
 
